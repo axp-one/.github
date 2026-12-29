@@ -33,7 +33,7 @@ sequenceDiagram
 ## Where it stands
 
 - **Early, and test money only.** Nothing here has handled real money, and there is no public sign-up yet.
-- **Solana first.
+- **Solana first.**
 - **Tested in the open.** Every repository has a `TESTING.md` that says what was tried and what was not.
 - **An open proposal.** We proposed `sponsored-access` as an extension to x402 ([issue 4548](https://github.com/x402-foundation/x402/issues/4548)). 
 
