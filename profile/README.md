@@ -26,6 +26,7 @@ sequenceDiagram
 |---|---|
 | [x402-sponsored-page](https://github.com/axp-one/x402-sponsored-page) | A sponsor pays for a page over [x402](https://www.x402.org), from a wallet or from a Squads vault with a daily limit |
 | [x402-sponsored-page-cloudflare](https://github.com/axp-one/x402-sponsored-page-cloudflare) | The same as a Cloudflare Worker, with a list of the traps |
+| [mpp-sponsored-page](https://github.com/axp-one/mpp-sponsored-page) | A sponsor pays for a page over [MPP](https://mpp.dev), on Tempo's test network |
 | [publisher](https://github.com/axp-one/publisher) | The program a publisher installs: it shows the offer, checks the payment and hands out the data |
 | [paywall-leak-check](https://github.com/axp-one/paywall-leak-check) | Before you sell data: is it already public somewhere else on your site? |
 | [cloudflare-worker-handover](https://github.com/axp-one/cloudflare-worker-handover) | Hand a Worker over to your customer, and check that your own key no longer works |
